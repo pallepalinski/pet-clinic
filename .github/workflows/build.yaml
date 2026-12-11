@@ -22,5 +22,5 @@ jobs:
       run: |
         mvn package
         docker build --tag ghcr.io/pallepalinski/petclinic:latest -f Dockerfile .
-        docker login --username pallepalinski --password $GITHUB_ACCESTOKEN ghcr.io
+        docker login --username pallepalinski --password $GITHUB_ACCESSTOKEN ghcr.io
         docker push ghcr.io/pallepalinski/petclinic:latest
